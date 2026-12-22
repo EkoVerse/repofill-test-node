@@ -1,9 +1,9 @@
-// {{ project_name }}
+// Chai & "Code"
 import { createServer } from "node:http";
 import { pathToFileURL } from "node:url";
 
-export const NAME = "{{ project_name }}";
-const PORT = process.env.PORT || "{{ port }}";
+export const NAME = "Chai & \"Code\"";
+const PORT = process.env.PORT || "4000";
 
 export function createApp() {
   return createServer((req, res) => {

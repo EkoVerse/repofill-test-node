@@ -1,8 +1,8 @@
 {
-  "name": "my-node-app",
+  "name": "chai-code",
   "version": "0.1.0",
-  "description": "{{ description }}",
-  "author": "{{ author }}",
+  "description": "Serves chai: hot & fast.",
+  "author": "Asha Sharma",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

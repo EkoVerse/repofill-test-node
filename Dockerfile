@@ -1,8 +1,8 @@
-# {{ project_name }}
+# Chai & "Code"
 FROM node:24-alpine
-LABEL org.opencontainers.image.description="{{ description }}"
+LABEL org.opencontainers.image.description="Serves chai: hot & fast."
 WORKDIR /app
 COPY package.json ./
 COPY src ./src
-EXPOSE {{ port }}
+EXPOSE 4000
 CMD ["node", "src/server.js"]

@@ -1,18 +1,6 @@
-<!-- repofill:remove-start -->
-# Node project template
+# Chai & "Code"
 
-A tiny web server that sets itself up with [Repofill](https://repofill.ekoverse.in).
-
-**[➡️ Make my project](https://repofill.ekoverse.in/#t=EkoVerse/repofill-example-node)**
-
-Everything below this line is the README your own project will get.
-
----
-<!-- repofill:remove-end -->
-
-# {{ project_name }}
-
-{{ description }}
+Serves chai: hot & fast.
 
 ## Run it
 
@@ -20,7 +8,7 @@ Everything below this line is the README your own project will get.
 npm start
 ```
 
-Then open http://localhost:{{ port }}
+Then open http://localhost:4000
 
 ## Test it
 
@@ -28,4 +16,4 @@ Then open http://localhost:{{ port }}
 npm test
 ```
 
-Made by {{ author }}. License: {{ license }}.
+Made by Asha Sharma. License: MIT.
